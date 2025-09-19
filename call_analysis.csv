@@ -1,0 +1,6 @@
+"Transcript","Summary","Sentiment","Call Reason","Action Items"
+"nice product","The customer complimented the product.","positive","Complimenting the product","Respond with a thank you and consider a follow-up question to gather more feedback."
+"bad quality ","The customer expressed dissatisfaction with the product quality.","negative","product quality issue","Improve product quality, Respond to customer concerns"
+"average product .","The customer mentioned the average product, but no further details were provided.","neutral","Product inquiry","Request more information about the product, Provide product details to the customer"
+"todays food was not good.","The customer was unhappy with the food served today, stating it was not good.","negative","complaint about food quality","Investigate the food preparation process, Review customer feedback to identify areas for improvement"
+"my interview was nice but technical issue was there","The customer had a nice interview but experienced a technical issue.","negative","technical issue","Resolve the technical issue, Follow up with the customer to ensure the issue is resolved"
